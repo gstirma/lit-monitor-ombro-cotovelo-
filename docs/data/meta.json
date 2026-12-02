@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-11-28 16:31 UTC",
- "generated_date": "2026-11-28",
- "total": 3431,
+ "generated_at": "2026-12-02 05:16 UTC",
+ "generated_date": "2026-12-02",
+ "total": 3502,
  "by_subtema": {
-  "Ombro e Cotovelo": 377,
-  "Ombro": 2181,
-  "Cotovelo": 498,
-  "Geral": 375
+  "Ombro": 2226,
+  "Cotovelo": 511,
+  "Ombro e Cotovelo": 385,
+  "Geral": 380
  },
  "by_source": {
-  "PubMed": 1820,
-  "OpenAlex": 1611
+  "OpenAlex": 1632,
+  "PubMed": 1870
  }
 }
